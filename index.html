@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Khatri — Backend Developer</title>
+  <meta name="description" content="Portfolio of Aditya Khatri, Backend Developer specializing in Laravel REST APIs, Next.js, Core PHP, MySQL optimization, RBAC, and enterprise ERP systems." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ff6b00'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2309090b' font-family='sans-serif' font-weight='700' font-size='26'%3EAK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Glassy Pill Navigation Bar -->
+  <header class="navbar-shell" id="top">
+    <nav class="navbar-pill" aria-label="Primary Navigation">
+      <a href="#home" class="brand-pill" aria-label="Aditya Khatri Home">
+        <img src="./aditya-portrait.jpg" alt="" class="brand-avatar" width="26" height="26" aria-hidden="true" />
+        <span class="brand-text">Aditya Khatri</span>
+      </a>
+
+      <div class="nav-links-wrap" id="navLinksWrap">
+        <span class="nav-active-pill" id="navActivePill" aria-hidden="true"></span>
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#systems" class="nav-link" data-section="systems">Systems</a>
+        <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <button type="button" class="nav-link nav-inquiry-btn" id="navInquiryBtn">Inquiry</button>
+      </div>
+
+      <div class="nav-actions">
+        <a href="./Aditya_Khatri_Backend_Developer_Resume.pdf" target="_blank" rel="noopener" class="glass-pill glass-pill--accent nav-resume-btn">
+          <span>Resume</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+
+        <button type="button" class="mobile-menu-toggle glass-pill" id="mobileMenuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Glassy Pill Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+        <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+        <a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a>
+        <a href="#systems" class="mobile-nav-link" data-section="systems">Systems</a>
+        <a href="#stack" class="mobile-nav-link" data-section="stack">Stack</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+        <button type="button" class="mobile-nav-link mobile-inquiry-trigger" id="mobileInquiryBtn">Inquiry</button>
+        <a href="./Aditya_Khatri_Backend_Developer_Resume.pdf" target="_blank" rel="noopener" class="glass-pill glass-pill--accent mobile-resume-link">
+          View Resume PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Developer X 3-Column Editorial Layout + Motion Graphics) -->
+    <section id="home" class="hero-band section-spy">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-orb"></div>
+        <svg class="hero-orbit-svg" viewBox="0 0 600 600" fill="none">
+          <circle cx="300" cy="300" r="215" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="6 10" />
+          <circle cx="300" cy="300" r="270" stroke="rgba(255,107,0,0.14)" stroke-width="1" stroke-dasharray="90 280" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-left reveal">
+          <span class="hero-bar" aria-hidden="true"></span>
+          <h1 class="hero-title">
+            <span class="hero-line-mask"><span class="hero-line">I&rsquo;m Aditya, a</span></span>
+            <span class="hero-line-mask"><span class="hero-line hero-line--delay">Backend Developer</span></span>
+          </h1>
+          <p class="hero-lead">
+            Full-time engineer at Mavenbird Technologies designing scalable Laravel REST APIs, Next.js frontends, enterprise ERP platforms, and MySQL architectures.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#about" class="scroll-circle-btn magnetic" aria-label="Scroll to About section">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+            <a href="./Aditya_Khatri_Backend_Developer_Resume.pdf" target="_blank" rel="noopener" class="glass-pill glass-pill--sheen">
+              <span>View Resume</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Center Portrait -->
+        <div class="hero-portrait-wrap reveal">
+          <img
+            src="./aditya-portrait.jpg"
+            alt="Aditya Khatri — Backend Developer"
+            class="hero-portrait"
+            width="520"
+            height="680"
+          />
+        </div>
+
+        <!-- Right Info Rail -->
+        <aside class="hero-right reveal" aria-label="Profile highlights">
+          <div class="hero-rail-block">
+            <h2 class="rail-heading mono">ABOUT ME</h2>
+            <p class="rail-copy">
+              1.5+ years building production RESTful APIs, JWT &amp; RBAC systems, and tuned MySQL schemas across Core PHP, Laravel, and Next.js.
+            </p>
+            <a href="#about" class="rail-link">
+              <span>LEARN MORE</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="hero-rail-block">
+            <h2 class="rail-heading mono">MY WORK</h2>
+            <p class="rail-copy">
+              Engineered multi-tenant ERP &amp; HRMS backends, a 6-signer E-Signature platform, and the Muaban247 classifieds marketplace.
+            </p>
+            <a href="#systems" class="rail-link">
+              <span>BROWSE SYSTEMS</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="hero-rail-block hero-rail-block--last">
+            <h2 class="rail-heading mono">CONNECT</h2>
+            <div class="rail-socials">
+              <a href="mailto:khatriadityakhatri4@gmail.com" class="glass-pill glass-pill--icon" title="Email khatriadityakhatri4@gmail.com" aria-label="Email khatriadityakhatri4@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
+              <a href="https://wa.me/919328538214" target="_blank" rel="noopener" class="glass-pill glass-pill--icon" title="Chat on WhatsApp (+91-9328538214)" aria-label="Chat on WhatsApp (+91-9328538214)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </a>
+              <button type="button" class="glass-pill glass-pill--icon copy-trigger" data-copy="khatriadityakhatri4@gmail.com" title="Copy Email Address" aria-label="Copy Email Address">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+              </button>
+              <a href="./Aditya_Khatri_Backend_Developer_Resume.pdf" target="_blank" rel="noopener" class="glass-pill glass-pill--mini mono">
+                PDF
+              </a>
+            </div>
+            <div class="rail-contact-meta">
+              <a href="mailto:khatriadityakhatri4@gmail.com" class="rail-meta-link">khatriadityakhatri4@gmail.com</a>
+              <a href="https://wa.me/919328538214" target="_blank" rel="noopener" class="rail-meta-link mono">WhatsApp: +91-9328538214</a>
+              <p class="rail-location">Ahmedabad, Gujarat, India</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Kinetic Capability Marquee Strip -->
+      <div class="marquee-strip" aria-label="Core Engineering Capabilities">
+        <div class="marquee-track">
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Laravel REST APIs</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Next.js</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Core PHP</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>MySQL Query Tuning</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>JWT &amp; Granular RBAC</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Multi-Signer E-Signature</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Twilio Verify OTP</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Enterprise CRM &amp; ERP</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Postman &amp; Git</span>
+        </div>
+        <div class="marquee-track" aria-hidden="true">
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Laravel REST APIs</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Next.js</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Core PHP</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>MySQL Query Tuning</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>JWT &amp; Granular RBAC</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Multi-Signer E-Signature</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Twilio Verify OTP</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Enterprise CRM &amp; ERP</span>
+          <span class="marquee-item mono"><span class="marquee-dot"></span>Postman &amp; Git</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Developer X Split + Stat Band) -->
+    <section id="about" class="section-band section-band--alt section-spy">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-left reveal">
+            <p class="eyebrow-slash mono"><span class="slash">/</span> ABOUT ME</p>
+            <h2 class="section-title">I&rsquo;ve been developing backend systems for enterprise teams.</h2>
+            <p class="section-copy">
+              Backend Developer with 1.5+ years of experience designing, building, and maintaining scalable RESTful APIs, enterprise CRM/ERP systems, and an E-Signature digital document signing platform using PHP (Laravel), Next.js, and MySQL. Skilled from database schema design and query tuning to JWT authentication, Role &amp; Permission (RBAC) management, and automated signed PDF workflows in Agile teams with Git/GitHub and Postman.
+            </p>
+            <div class="about-capabilities mono">
+              <span>RESTful &amp; SOAP APIs</span>
+              <span>&middot;</span>
+              <span>JWT &amp; Granular RBAC</span>
+              <span>&middot;</span>
+              <span>MySQL Query Tuning</span>
+              <span>&middot;</span>
+              <span>Multi-Signer E-Sign</span>
+            </div>
+          </div>
+
+          <div class="about-stats enterprise-grid-2x2 reveal">
+            <div class="stat-item enterprise-cell">
+              <strong class="stat-num" data-target="1.5" data-suffix="+" data-decimals="1">1.5+</strong>
+              <span class="stat-label">Years of production experience</span>
+            </div>
+            <div class="stat-item enterprise-cell">
+              <strong class="stat-num" data-target="4" data-suffix="" data-decimals="0">4</strong>
+              <span class="stat-label">Enterprise systems shipped</span>
+            </div>
+            <div class="stat-item enterprise-cell">
+              <strong class="stat-num" data-target="8.0" data-suffix="" data-decimals="1">8.0</strong>
+              <span class="stat-label">MCA CGPA &middot; JG University</span>
+            </div>
+            <div class="stat-item enterprise-cell">
+              <strong class="stat-num" data-target="8.5" data-suffix="" data-decimals="1">8.5</strong>
+              <span class="stat-label">BCA CGPA &middot; GLS University</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience" class="section-band section-spy">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow-slash mono"><span class="slash">/</span> WORK EXPERIENCE</p>
+          <h2 class="section-title">Engineering Career</h2>
+          <p class="section-subtitle">Full-time production roles building backend services, API-driven enterprise platforms, and full-stack web applications.</p>
+        </div>
+
+        <div class="enterprise-panel reveal">
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-meta-row mono">
+                  <span class="timeline-period">Dec 2025 &ndash; Present</span>
+                  <span class="timeline-status">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    Current Role
+                  </span>
+                </div>
+                <h3 class="timeline-role">Full-Stack Developer</h3>
+                <p class="timeline-company">Mavenbird Technologies Pvt. Ltd.</p>
+              </div>
+              <div class="timeline-stack mono">Laravel &middot; Next.js &middot; JWT &amp; RBAC &middot; Twilio Verify</div>
+            </div>
+
+            <ul class="timeline-list">
+              <li>Designed and maintained secure RESTful APIs in Laravel with JWT authentication and granular Role &amp; Permission management across three production projects.</li>
+              <li>Independently built the backend Login and Signup module with OTP-based verification for Muaban247 &ndash; Classifieds Platform (OsClass), using Laravel and Twilio Verify.</li>
+              <li>Built the complete backend for Super Admin, Admin, and Recruitment modules in HRMS, exposing REST APIs consumed by the frontend for an end-to-end, API-driven application flow.</li>
+              <li>Currently developing backend services for Portal, a full-scale ERP system spanning CRM, PMS, Sales, Leads, and Recruitment modules, using RESTful API architecture.</li>
+              <li>Collaborated in an Agile environment, using Git/GitHub for version control and Postman for API testing and documentation.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-meta-row mono">
+                  <span class="timeline-period">Apr 2025 &ndash; Dec 2025</span>
+                  <span class="timeline-type">Full-Time</span>
+                </div>
+                <h3 class="timeline-role">Jr. Full-Stack Developer</h3>
+                <p class="timeline-company">Octanics Pvt. Ltd.</p>
+              </div>
+              <div class="timeline-stack mono">Laravel &middot; Angular &middot; MySQL &middot; REST APIs</div>
+            </div>
+
+            <ul class="timeline-list">
+              <li>Designed RESTful APIs in Laravel with robust request validation, structured error handling, and consistent response formatting for enterprise clients.</li>
+              <li>Architected scalable REST API structures for enterprise ERP modules and reduced database load through targeted query optimization and indexing.</li>
+              <li>Built and shipped full-stack web applications end-to-end using Laravel (backend) and Angular (frontend) following Agile development practices.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Production Systems & Projects -->
+    <section id="systems" class="section-band section-band--alt section-spy">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow-slash mono"><span class="slash">/</span> PRODUCTION SYSTEMS</p>
+          <div class="section-head-row">
+            <div>
+              <h2 class="section-title">Selected Engineering Work</h2>
+              <p class="section-subtitle">Enterprise modules, digital signing infrastructure, and production platforms delivered in engineering teams.</p>
+            </div>
+
+            <div class="filter-bar glass-pill-group" role="tablist" aria-label="Filter systems by focus">
+              <span class="filter-active-pill" id="filterActivePill" aria-hidden="true"></span>
+              <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="filter-pill" data-filter="erp" role="tab" aria-selected="false">ERP &amp; HRMS</button>
+              <button type="button" class="filter-pill" data-filter="api" role="tab" aria-selected="false">Backend &amp; APIs</button>
+              <button type="button" class="filter-pill" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid enterprise-projects-grid" id="projectsGrid">
+          <article class="project-card project-cell reveal" data-categories="erp api fullstack">
+            <div class="project-top mono">
+              <span class="project-period">Jun 2026 &ndash; Dec 2026</span>
+              <span class="project-category">Enterprise ERP</span>
+            </div>
+            <h3 class="project-title">ERP &ndash; Mavenbird Technologies</h3>
+            <p class="project-desc">
+              Multi-tenant enterprise resource planning platform with package-wise and company-wise RBAC authentication across Super Admin, Admin, and Employee roles.
+            </p>
+            <ul class="project-highlights">
+              <li>Super Admin (Company, Billing, Support Ticket) &amp; Admin (PMS, Project, Task, Contract, Timesheet, Custom Task Log) backends.</li>
+              <li>Full Recruitment module: Dashboard, Jobs, Applications, Interview Scheduling, Offer Letters, Skills, Candidate DB &amp; Reports.</li>
+              <li>CRM, Lead, Client Project/Invoice/Proposal tracking, plus Employee Attendance &amp; Leave backends.</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stack-line mono">Laravel API &middot; RBAC &middot; MySQL</span>
+              <button type="button" class="glass-pill project-detail-btn" data-open-modal="erp">
+                <span>Architecture</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card project-cell reveal" data-categories="erp api fullstack">
+            <div class="project-top mono">
+              <span class="project-period">HRMS Integration</span>
+              <span class="project-category">Document Signing</span>
+            </div>
+            <h3 class="project-title">E-Signature Module &ndash; Digital Document Signing System</h3>
+            <p class="project-desc">
+              Standalone digital document signing system integrated with HRMS using a dedicated Next.js frontend and Laravel REST APIs.
+            </p>
+            <ul class="project-highlights">
+              <li>Configurable multi-signer workflows (up to 6 signers) with secure token-based external signing links.</li>
+              <li>Audit tracking and sender controls (Remind, Resend, Void) with automated email status notifications.</li>
+              <li>Automated digital signature capture, signed PDF generation, and completion certificates.</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stack-line mono">Next.js &middot; Laravel API &middot; PDF Pipeline</span>
+              <button type="button" class="glass-pill project-detail-btn" data-open-modal="esign">
+                <span>Architecture</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card project-cell reveal" data-categories="api fullstack">
+            <div class="project-top mono">
+              <span class="project-period">Mar 2026 &ndash; Jun 2026</span>
+              <span class="project-category">Marketplace</span>
+            </div>
+            <h3 class="project-title">Muaban247 &ndash; Classifieds Platform (OsClass)</h3>
+            <p class="project-desc">
+              Sole full-stack developer responsible for designing, building, and deploying a multi-vendor classifieds marketplace in production.
+            </p>
+            <ul class="project-highlights">
+              <li>OTP-based Signup &amp; Login authentication built with Laravel and Twilio Verify for multi-vendor shop owners.</li>
+              <li>AI-assisted auto-fill generating structured listing details from user-entered titles and descriptions.</li>
+              <li>Featured Ads &amp; Premium Ads promotions, subscription module, and ongoing production enhancements.</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stack-line mono">Laravel &middot; Twilio Verify &middot; AI Auto-Fill</span>
+              <button type="button" class="glass-pill project-detail-btn" data-open-modal="muaban">
+                <span>Architecture</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card project-cell reveal" data-categories="erp fullstack">
+            <div class="project-top mono">
+              <span class="project-period">Dec 2025 &ndash; Mar 2026</span>
+              <span class="project-category">Internal Portal</span>
+            </div>
+            <h3 class="project-title">Mavenbird Portal System</h3>
+            <p class="project-desc">
+              Modular internal portal uniting Sales, Leads, and Recruitment operations with fine-grained module-level Role &amp; Permission controls.
+            </p>
+            <ul class="project-highlights">
+              <li>Built responsive interfaces with HTML5, CSS3, and JavaScript across core operational workflows.</li>
+              <li>Implemented dedicated Sales, Leads, and Recruitment modules tailored to internal team processes.</li>
+              <li>Enforced module-level Role and Permission management across the platform for controlled access.</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stack-line mono">HTML5 &middot; CSS3 &middot; JS &middot; Module RBAC</span>
+              <button type="button" class="glass-pill project-detail-btn" data-open-modal="portal">
+                <span>Architecture</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack & Credentials (Enterprise Specification Grid + Academic Record Table) -->
+    <section id="stack" class="section-band section-spy">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow-slash mono"><span class="slash">/</span> TECHNICAL STACK</p>
+          <h2 class="section-title">Skills &amp; Credentials</h2>
+          <p class="section-subtitle">Core backend engineering capabilities, production frameworks, and academic qualifications.</p>
+        </div>
+
+        <div class="enterprise-stack-grid reveal">
+          <div class="stack-cell">
+            <h3 class="stack-cell-title mono">Backend &amp; APIs</h3>
+            <ul class="stack-spec-list">
+              <li>RESTful API Design &amp; Development</li>
+              <li>SOAP APIs &amp; API Integration</li>
+              <li>JWT Authentication &amp; OAuth Concepts</li>
+              <li>Role &amp; Permission (RBAC) Management</li>
+            </ul>
+          </div>
+
+          <div class="stack-cell">
+            <h3 class="stack-cell-title mono">Databases</h3>
+            <ul class="stack-spec-list">
+              <li>MySQL</li>
+              <li>Relational Schema Design</li>
+              <li>Query Optimization &amp; Indexing</li>
+              <li>Database Performance Tuning</li>
+            </ul>
+          </div>
+
+          <div class="stack-cell">
+            <h3 class="stack-cell-title mono">Programming Languages</h3>
+            <ul class="stack-spec-list">
+              <li>Core PHP &amp; Laravel</li>
+              <li>Next.js &amp; JavaScript</li>
+              <li>HTML5 &amp; CSS3</li>
+            </ul>
+          </div>
+
+          <div class="stack-cell">
+            <h3 class="stack-cell-title mono">Frameworks &amp; Libraries</h3>
+            <ul class="stack-spec-list">
+              <li>Laravel &amp; Next.js</li>
+              <li>React.js &amp; Angular</li>
+              <li>TanStack Query &amp; Bootstrap</li>
+            </ul>
+          </div>
+
+          <div class="stack-cell">
+            <h3 class="stack-cell-title mono">Frontend &amp; Rich Text</h3>
+            <ul class="stack-spec-list">
+              <li>Tailwind CSS &amp; SCSS</li>
+              <li>jQuery &amp; Responsive Web Design</li>
+              <li>CKEditor, Tiptap Editor &amp; NPM</li>
+            </ul>
+          </div>
+
+          <div class="stack-cell">
+            <h3 class="stack-cell-title mono">Tools &amp; Integrations</h3>
+            <ul class="stack-spec-list">
+              <li>Postman (API Testing &amp; Docs)</li>
+              <li>Twilio Verify (OTP Verification)</li>
+              <li>AI-Assisted Auto-Fill &amp; Git / GitHub</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Enterprise Credentials Table -->
+        <div class="credentials-panel reveal">
+          <div class="credentials-header mono">EDUCATION &amp; CERTIFICATION</div>
+          <div class="credentials-table">
+            <div class="credential-row">
+              <span class="cred-period mono">2024 &ndash; 2026</span>
+              <span class="cred-title">Master of Computer Applications (MCA)</span>
+              <span class="cred-org">JG University, Ahmedabad</span>
+              <span class="cred-meta mono">CGPA: 8.0 / 10</span>
+            </div>
+            <div class="credential-row">
+              <span class="cred-period mono">2021 &ndash; 2024</span>
+              <span class="cred-title">Bachelor of Computer Applications (BCA)</span>
+              <span class="cred-org">GLS University, Ahmedabad</span>
+              <span class="cred-meta mono">CGPA: 8.5 / 10</span>
+            </div>
+            <div class="credential-row">
+              <span class="cred-period mono">Certification</span>
+              <span class="cred-title">Internship Certificate &mdash; Full-Stack Web Development</span>
+              <span class="cred-org">Octanics Software Pvt. Ltd.</span>
+              <span class="cred-meta mono">PHP &middot; Laravel &middot; Angular &middot; MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-band section-band--alt section-spy">
+      <div class="container">
+        <div class="contact-card enterprise-panel reveal">
+          <div>
+            <p class="eyebrow-slash mono"><span class="slash">/</span> CONTACT</p>
+            <h2 class="contact-title">Let&rsquo;s connect on backend &amp; full-stack engineering roles.</h2>
+            <p class="contact-desc">
+              Full-Stack Developer at Mavenbird Technologies Pvt. Ltd. Open to connecting with engineering leaders and technical recruiters.
+            </p>
+          </div>
+
+          <div class="contact-actions contact-actions--inline">
+            <button type="button" class="glass-pill glass-pill--accent glass-pill--lg glass-pill--sheen" id="openContactModalBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>Get in Touch</span>
+            </button>
+            <a href="./Aditya_Khatri_Backend_Developer_Resume.pdf" target="_blank" rel="noopener" class="glass-pill glass-pill--lg">
+              <span>Download Resume PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Aditya Khatri &middot; Backend &amp; Full-Stack Developer</p>
+      <a href="#home" class="glass-pill glass-pill--mini">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Glassy Architecture Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-glass-panel">
+      <div class="modal-header">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button type="button" class="glass-pill modal-close-btn" id="modalCloseBtn" aria-label="Close architecture details">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-section">
+        <span class="mono modal-section-label">KEY DELIVERABLES &amp; ARCHITECTURE</span>
+        <ul class="modal-list" id="modalList"></ul>
+      </div>
+      <div class="modal-section">
+        <span class="mono modal-section-label">TECHNOLOGIES USED</span>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Glassy Inquiry Form Pop-Out Modal -->
+  <div class="modal-backdrop" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-glass-panel contact-modal-panel" id="contactModalPanel">
+      <div class="modal-header">
+        <div class="contact-modal-profile">
+          <img src="./aditya-portrait.jpg" alt="Aditya Khatri" class="contact-modal-avatar" width="40" height="40" />
+          <div>
+            <h3 class="contact-modal-name" id="contactModalTitle">Inquiry Form &mdash; Aditya Khatri</h3>
+            <p class="contact-modal-role">Backend Developer &middot; Mavenbird Technologies Pvt. Ltd.</p>
+          </div>
+        </div>
+        <button type="button" class="glass-pill modal-close-btn" id="contactModalCloseBtn" aria-label="Close inquiry form">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="inquiry-quick-bar">
+        <a href="mailto:khatriadityakhatri4@gmail.com" class="inquiry-quick-item">
+          <span class="cm-label mono">EMAIL</span>
+          <span class="cm-value">khatriadityakhatri4@gmail.com</span>
+        </a>
+        <a href="https://wa.me/919328538214" target="_blank" rel="noopener" class="inquiry-quick-item">
+          <span class="cm-label mono">WHATSAPP</span>
+          <span class="cm-value mono">+91-9328538214</span>
+        </a>
+        <a href="./Aditya_Khatri_Backend_Developer_Resume.pdf" target="_blank" rel="noopener" class="inquiry-quick-item">
+          <span class="cm-label mono">RESUME</span>
+          <span class="cm-value">View PDF &nearr;</span>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="contact-form-grid">
+          <label class="form-field">
+            <span class="form-label mono">YOUR NAME</span>
+            <input type="text" id="contactName" name="name" placeholder="Recruiter / Hiring Manager" required minlength="2" maxlength="120" />
+          </label>
+          <label class="form-field">
+            <span class="form-label mono">YOUR EMAIL</span>
+            <input type="email" id="contactEmail" name="email" placeholder="you@company.com" required maxlength="160" />
+          </label>
+        </div>
+        <label class="form-field">
+          <span class="form-label mono">INQUIRY SUBJECT</span>
+          <input type="text" id="contactSubject" name="subject" placeholder="Backend Developer Role / Engineering Inquiry" maxlength="140" />
+        </label>
+        <label class="form-field">
+          <span class="form-label mono">MESSAGE</span>
+          <textarea id="contactMessage" name="message" rows="3" placeholder="Share role details, team context, or message..." required minlength="5" maxlength="4000"></textarea>
+        </label>
+        <div class="contact-form-footer">
+          <p class="contact-form-status" id="contactFormStatus" role="status" aria-live="polite"></p>
+          <button type="submit" class="glass-pill glass-pill--accent glass-pill--sheen" id="contactSubmitBtn">
+            <span>Submit Inquiry</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Bottom-Center Perpendicular Rocket Launch Stage -->
+      <div class="rocket-launch-stage" id="rocketLaunchStage" hidden aria-hidden="true">
+        <div class="launch-beam"></div>
+        <div class="launch-smoke-group">
+          <span class="smoke-puff smoke-puff--1"></span>
+          <span class="smoke-puff smoke-puff--2"></span>
+          <span class="smoke-puff smoke-puff--3"></span>
+          <span class="smoke-puff smoke-puff--4"></span>
+        </div>
+        <div class="launch-pad-line"></div>
+        <div class="launch-rocket-wrap">
+          <svg class="launch-rocket-svg" width="108" height="156" viewBox="0 0 108 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="rocketBodyGrad" x1="32" y1="12" x2="76" y2="112" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="65%" stop-color="#e2e8f0" />
+                <stop offset="100%" stop-color="#94a3b8" />
+              </linearGradient>
+              <linearGradient id="rocketNoseGrad" x1="54" y1="6" x2="54" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#fdba74" />
+                <stop offset="100%" stop-color="#ff6b00" />
+              </linearGradient>
+              <linearGradient id="flameOuterGrad" x1="54" y1="112" x2="54" y2="154" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ff6b00" />
+                <stop offset="60%" stop-color="#fb923c" />
+                <stop offset="100%" stop-color="rgba(251,146,60,0)" />
+              </linearGradient>
+              <linearGradient id="flameInnerGrad" x1="54" y1="112" x2="54" y2="142" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="65%" stop-color="#fef08a" />
+                <stop offset="100%" stop-color="rgba(254,240,138,0)" />
+              </linearGradient>
+            </defs>
+            <!-- Thruster Flame -->
+            <path class="flame-outer" d="M40 112 C40 128 46 146 54 155 C62 146 68 128 68 112 Z" fill="url(#flameOuterGrad)" />
+            <path class="flame-inner" d="M46 112 C46 124 50 136 54 142 C58 136 62 124 62 112 Z" fill="url(#flameInnerGrad)" />
+            <!-- Left & Right Fins -->
+            <path d="M34 74 L14 102 L18 110 L36 100 Z" fill="#ff6b00" />
+            <path d="M74 74 L94 102 L90 110 L72 100 Z" fill="#ea580c" />
+            <!-- Center Stabilizer Fin -->
+            <rect x="52" y="88" width="4" height="22" rx="2" fill="#fb923c" />
+            <!-- Main Fuselage -->
+            <path d="M54 6 C38 28 34 54 34 98 L40 108 H68 L74 98 C74 54 70 28 54 6 Z" fill="url(#rocketBodyGrad)" />
+            <!-- Nose Cone -->
+            <path d="M54 6 C45 18 40 29 38 40 H70 C68 29 63 18 54 6 Z" fill="url(#rocketNoseGrad)" />
+            <!-- Porthole Window -->
+            <circle cx="54" cy="62" r="11" fill="#0f172a" stroke="#94a3b8" stroke-width="3" />
+            <circle cx="51" cy="59" r="3" fill="rgba(255,255,255,0.55)" />
+            <!-- Engine Nozzle -->
+            <path d="M42 108 H66 L69 114 H39 Z" fill="#334155" />
+          </svg>
+        </div>
+        <span class="launch-caption mono">DISPATCHING INQUIRY...</span>
+      </div>
+
+      <!-- Sent Confirmation View (Centered Inside Modal) -->
+      <div class="inquiry-success-view" id="inquirySuccessView" hidden>
+        <div class="success-icon-ring" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <div class="success-rocket-badge mono">INQUIRY DELIVERED</div>
+        <h4 class="success-title">Message delivered to Aditya Khatri</h4>
+        <p class="success-copy">
+          Your inquiry has been sent to <strong>khatriadityakhatri4@gmail.com</strong> and a confirmation copy has been delivered to your email.
+        </p>
+        <div class="success-actions">
+          <button type="button" class="glass-pill" id="inquiryResetBtn">Send Another</button>
+          <button type="button" class="glass-pill success-done-btn" id="inquiryDoneBtn">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback pill -->
+  <div class="toast-pill glass-pill glass-pill--accent" id="toastPill" role="status" aria-live="polite">
+    Copied to clipboard
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
