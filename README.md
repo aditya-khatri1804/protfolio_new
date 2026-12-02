@@ -15,6 +15,11 @@ Personal developer portfolio for **Aditya Khatri** (Backend Developer — Next.j
    ```
 2. Start the local server:
    ```bash
-   python server.py
+   python local_server.py
    ```
 3. Open `http://localhost:4173` in your browser.
+
+## Deploy on Vercel
+
+- Static assets are served from `.` via `vercel.json`, and `/api/contact` runs via `api/contact.py`.
+- Set **Framework Preset** to **Other** (if not auto-applied) and configure `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, and `CONTACT_TO` in **Project Settings → Environment Variables**.
